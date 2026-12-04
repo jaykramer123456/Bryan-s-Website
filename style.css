@@ -131,3 +131,35 @@
                 border-radius: 15px;
                 box-shadow: 0px 4px 15px black;
             }
+
+            @media screen and (max-width: 600px) {
+                #welcomeImage {
+                    width: 90%;
+                }
+                #wrapper {
+                    width: 95%;
+                }
+                #why {
+                    width: 90%;
+                }
+                #nav button {
+                    display: block;
+                    width: 90%;
+                    margin: 10px auto;
+                }
+                #nav {
+                    position: static;
+                    width: 100%;
+                    height: auto;
+                    padding-top: 20px;
+                    flex-direction: row;
+                    flex-wrap: wrap;
+                    justify-content: center;
+                }
+                #expectContain {
+                    width: 90%;
+                }
+                #contactMe {
+                    width: 90%
+                }
+            }
