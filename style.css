@@ -1,0 +1,133 @@
+ h3 {
+        font-family: Arial, Helvetica, sans-serif;
+       }
+       
+       #title {
+            font-size: 48px;
+            color: rgb(62, 73, 82)
+        }
+        body {
+            background-color: rgb(149, 117, 74);
+            text-align: center;
+        }
+        #wrapper {
+            background-color: white;
+            width: 70%;
+            margin: auto;
+            padding: 5px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 15px black;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            font-size: 20px;
+        }
+        button {
+            background-color: royalblue;
+            color: white; 
+            font-size: 18px;
+            padding: 15px 25px;
+            border-radius: 10px;
+            border: none;
+            margin: 10px;
+            transition: .3s;
+        }
+        button:hover {
+            background-color: green;
+            transform: scale(1.05);
+        }
+        #why {
+            background-color: white;
+            width: 700px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px black;
+        }
+        ul {
+            list-style: none; 
+            padding: 0;
+            margin: 0;
+        }
+        #welcomeImage {
+            width: 350px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px gray;
+        }
+
+        #nav {
+            position: fixed;
+            left: 0px;
+            top:0px;
+
+            width: 200px;
+            height: 100vh;
+
+            background-color: #6b4f2a;
+
+            display: flex;
+            flex-direction: column;
+
+            align-items: center;
+            padding-top: 100px;
+
+            gap: 20px;
+            box-shadow: 4px 0px 10px rgba(0,0,0.3)
+        }
+
+        #bookButton {
+            background-color: green;
+        }
+        #bookButton:hover{
+            background-color: darkgreen;
+        }
+        #welcomePara {
+            max-width: 600px;
+            margin: 20px auto;
+            font-size: 22px;
+            line-height: 1.5;
+            color: #444;
+        }
+
+        #browse {
+            max-width: 600px;
+            margin: 40px auto;
+            line-height: 1.5;
+            font-size: 28px;
+            
+            }
+
+            #expectContain {
+            background-color: white;
+            width: 700px;
+            margin: 50px auto;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px black;
+            }
+
+            #popup {
+                display: none;
+                position: fixed; 
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-color: rgba(0,0,0, .8);
+            }
+            #popup img {
+                width: 70%;
+                max-width: 900px;
+                margin-top: 50px;
+            }
+            #contactMe {
+                background-color: white;
+                width: 700px;
+                margin: auto;
+                padding: 20px;
+                border-radius: 15px;
+                box-shadow: 0px 4px 15px black;
+            }
