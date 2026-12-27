@@ -146,7 +146,7 @@
                     width: 90%;
                 }
                  .navButtons {
-                    display: block;
+                    display: inline-block;
                     width: auto;
                     margin: 10px auto;
                 }
